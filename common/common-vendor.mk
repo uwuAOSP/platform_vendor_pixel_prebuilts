@@ -13,13 +13,15 @@ PRODUCT_COPY_FILES += \
     vendor/pixel/prebuilts/common/proprietary/product/usr/share/ime/google/d3_lms/zh_CN_2018030706.zip:$(TARGET_COPY_OUT_PRODUCT)/usr/share/ime/google/d3_lms/zh_CN_2018030706.zip
 
 PRODUCT_PACKAGES += \
+    libmosey_daemon_ffi \
     com.google.android.extservices \
     com.google.android.gmssystem.prodvic \
     GoogleExtShared \
     GooglePrintRecommendationService \
     DocumentsUIGoogle \
     TagGoogle \
-    CalculatorGooglePrebuilt_85006267 \
+    AiIconsPrebuilt_20260121 \
+    CalculatorGooglePrebuilt_85011599 \
     CalendarGooglePrebuilt \
     Chrome-Stub \
     DevicePolicyPrebuilt-v10572820 \
@@ -27,16 +29,23 @@ PRODUCT_PACKAGES += \
     LatinIMEGooglePrebuilt \
     ModuleMetadataGoogle \
     NgaResources \
+    NowPlayingPrebuilt \
     Photos \
+    PixelThemesStub2026 \
+    PixelWallpapers2026 \
     TrichromeLibrary-Stub \
+    WallpaperAIPrebuilt_10000372 \
+    WallpaperEmojiPrebuilt-p26-foldable-wallpaper \
     AndroidAutoStubPrebuilt \
     ConfigUpdater \
+    CustomizationBundlePrebuiltFullVersion \
     DeviceIntelligenceNetworkPrebuiltAstrea \
-    DevicePersonalizationAiAiPrebuiltPixel2025 \
-    GoogleRestorePrebuilt-v1007163 \
+    DevicePersonalizationAiAiPrebuiltPixel2026 \
+    GoogleRestorePrebuilt-v1054408 \
     PartnerSetupPrebuilt \
     Phonesky \
-    PrebuiltDeskClockGoogle_76042511 \
+    PixelLiveWallpaperPrebuilt-27000055 \
+    PrebuiltDeskClockGoogle_76060331 \
     PrebuiltGmsCoreVic_AdsDynamite \
     PrebuiltGmsCoreVic_CronetDynamite \
     PrebuiltGmsCoreVic_DynamiteLoader \
@@ -51,15 +60,20 @@ PRODUCT_PACKAGES += \
     VisionBarcodePrebuilt \
     SearchSelectorPrebuilt \
     SettingsIntelligenceGooglePrebuilt \
-    SetupWizardPrebuilt_versioned \
+    SetupWizardPrebuilt_cd1a \
     TurboPrebuilt \
     Velvet \
+    WallpaperEffect \
     WellbeingPrebuilt \
     Flipendo \
     GoogleServicesFramework \
-    SetupWizardPixelPrebuilt_versioned \
+    MagicPortraitWallpapers \
+    MoseyApp \
+    SetupWizardPixelPrebuilt_cd1a \
     StorageManagerGoogle \
-    TurboAdapter
+    TurboAdapter \
+    WallpaperPickerGoogleRelease \
+    mosey_server
 
 ifneq ($(WITH_GMS_COMMS_SUITE),false)
 
